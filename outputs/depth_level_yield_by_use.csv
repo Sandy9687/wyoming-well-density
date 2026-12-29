@@ -1,0 +1,8 @@
+use,n_depth,median_depth_ft,n_level,median_water_level_ft,n_yield,median_yield_gpm
+Municipal,232,200.0,213,21.0,386,325.0
+Irrigation,2191,119.0,2099,30.0,3304,625.0
+Industrial,327,762.0,290,200.0,466,60.0
+Domestic,18776,150.0,17891,50.0,21827,15.0
+Stock,7200,120.0,6064,52.0,7997,8.0
+Monitoring,6240,30.0,5894,15.0,12,5.0
+Other,1867,106.0,1789,24.0,2485,25.0
